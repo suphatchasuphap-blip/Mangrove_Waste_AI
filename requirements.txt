@@ -1,7 +1,5 @@
 streamlit
-tensorflow
+tensorflow==2.20.0
 numpy
 pandas
 pillow
-scikit-learn
-matplotlib
